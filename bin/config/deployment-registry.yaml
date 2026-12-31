@@ -51,7 +51,7 @@ services:
     repo: https://github.com/Vritti-ai/control-space-manager.git
     branch: master
   vritti-ideator:
-    repo: git@github.com:Vritti-ai/mind-manager-agent.git
+    repo: git@github.com:wity-ai/vritti-ideator.git
     branch: master
   vritti-ideator-unrefined:
     repo: https://github.com/Vritti-ai/ideator-unrefined.git
